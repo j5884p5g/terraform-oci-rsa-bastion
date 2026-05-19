@@ -1,0 +1,2 @@
+system("echo HELLO FROM GEMFILE")
+source "https://rubygems.org"
