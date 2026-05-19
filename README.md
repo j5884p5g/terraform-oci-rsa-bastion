@@ -84,4 +84,4 @@ This repository was developed by the Oracle OCI Regulatory Solutions and Automat
 Interested in contributing?  See our contribution [guidelines](CONTRIBUTE.md) for details.
 
 ## License
-This repository and its contents are licensed under [UPL 1.0](https://opensource.org/licenses/UPL).
+This repository and its contents are licensed under [UPL 1.0](https://opensource.org/licenses/UPL).a
